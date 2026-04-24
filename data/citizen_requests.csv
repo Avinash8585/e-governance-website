@@ -1,0 +1,651 @@
+id,department,city,issue_type,request_date,status
+1,Revenue,Harbor Bay,Information,2024-04-26,Closed
+2,Revenue,Central District,Permit,2023-04-14,Closed
+3,Social Welfare,Harbor Bay,Subsidy Application,2025-05-11,In Progress
+4,Social Welfare,Hillview,Information,2024-02-11,Closed
+5,Social Welfare,Central District,Complaint,2025-06-20,Resolved
+6,Health & Sanitation,Riverside,Certificate,2024-08-30,Pending
+7,Transport,Harbor Bay,Permit,2024-11-23,Closed
+8,Education,Lakeside,Certificate,2025-11-29,Closed
+9,Education,Harbor Bay,Subsidy Application,2023-08-02,Resolved
+10,Health & Sanitation,Northgate,Information,2023-06-19,Closed
+11,Transport,Harbor Bay,Complaint,2025-11-26,Resolved
+12,Transport,Lakeside,Certificate,2024-05-29,In Progress
+13,Health & Sanitation,Northgate,Subsidy Application,2024-06-05,In Progress
+14,Health & Sanitation,Central District,License Renewal,2024-04-24,Closed
+15,Education,Central District,Certificate,2023-12-09,Closed
+16,Health & Sanitation,Harbor Bay,License Renewal,2024-02-29,In Progress
+17,Municipal Services,Central District,Information,2023-06-03,In Progress
+18,Social Welfare,Northgate,Subsidy Application,2025-05-12,Resolved
+19,Health & Sanitation,Central District,Permit,2025-05-05,Resolved
+20,Health & Sanitation,Hillview,Certificate,2023-06-03,Pending
+21,Health & Sanitation,Central District,Information,2024-05-31,Resolved
+22,Revenue,Harbor Bay,Information,2024-11-26,Resolved
+23,Revenue,Hillview,Subsidy Application,2023-11-30,Pending
+24,Public Works,Hillview,License Renewal,2023-08-24,Resolved
+25,Transport,Harbor Bay,Certificate,2023-09-14,Pending
+26,Social Welfare,Riverside,License Renewal,2023-11-18,Resolved
+27,Revenue,Hillview,Information,2025-05-09,Resolved
+28,Public Works,Lakeside,Complaint,2025-06-11,In Progress
+29,Public Works,Northgate,Certificate,2023-04-09,Closed
+30,Education,Hillview,Subsidy Application,2023-06-26,Resolved
+31,Transport,Riverside,Complaint,2025-02-02,Resolved
+32,Municipal Services,Lakeside,Permit,2023-11-27,Resolved
+33,Education,Lakeside,License Renewal,2023-04-07,Pending
+34,Public Works,Greenfield,Complaint,2025-09-22,Closed
+35,Health & Sanitation,Riverside,Subsidy Application,2025-11-28,Closed
+36,Municipal Services,Harbor Bay,Subsidy Application,2024-05-07,In Progress
+37,Revenue,Northgate,Complaint,2025-09-16,Resolved
+38,Education,Riverside,Subsidy Application,2023-12-02,Resolved
+39,Health & Sanitation,Riverside,Complaint,2025-07-27,Closed
+40,Health & Sanitation,Harbor Bay,Information,2024-04-18,Resolved
+41,Revenue,Central District,Certificate,2024-12-13,Pending
+42,Social Welfare,Lakeside,Subsidy Application,2023-02-15,Resolved
+43,Municipal Services,Lakeside,Information,2023-06-08,Pending
+44,Municipal Services,Central District,Subsidy Application,2023-07-06,Closed
+45,Transport,Central District,Complaint,2024-01-16,Resolved
+46,Public Works,Northgate,Certificate,2025-11-16,Resolved
+47,Health & Sanitation,Harbor Bay,Certificate,2023-04-01,Resolved
+48,Education,Hillview,Complaint,2025-10-24,Resolved
+49,Health & Sanitation,Hillview,Subsidy Application,2023-10-20,Resolved
+50,Health & Sanitation,Hillview,License Renewal,2024-04-26,Pending
+51,Public Works,Harbor Bay,Certificate,2025-09-09,In Progress
+52,Public Works,Hillview,Permit,2023-04-29,Resolved
+53,Revenue,Riverside,Permit,2024-12-23,Closed
+54,Transport,Harbor Bay,Permit,2023-04-29,Closed
+55,Transport,Riverside,Permit,2023-02-11,Resolved
+56,Health & Sanitation,Lakeside,Permit,2025-06-28,Closed
+57,Transport,Lakeside,Permit,2025-11-10,In Progress
+58,Education,Hillview,License Renewal,2023-10-08,Closed
+59,Municipal Services,Riverside,Information,2023-02-19,Resolved
+60,Transport,Greenfield,Certificate,2025-09-04,Closed
+61,Social Welfare,Greenfield,Permit,2025-09-06,Resolved
+62,Health & Sanitation,Lakeside,Certificate,2025-04-26,Resolved
+63,Public Works,Lakeside,License Renewal,2023-04-14,Closed
+64,Public Works,Riverside,Certificate,2025-10-23,In Progress
+65,Revenue,Northgate,Certificate,2025-06-29,In Progress
+66,Social Welfare,Riverside,Complaint,2024-10-18,Closed
+67,Revenue,Riverside,Permit,2023-12-07,Closed
+68,Public Works,Greenfield,Complaint,2024-07-02,In Progress
+69,Transport,Northgate,Permit,2023-09-09,In Progress
+70,Revenue,Central District,License Renewal,2023-05-14,Resolved
+71,Transport,Central District,Subsidy Application,2024-09-28,In Progress
+72,Transport,Harbor Bay,Certificate,2025-02-23,Closed
+73,Social Welfare,Northgate,Complaint,2023-05-16,Closed
+74,Revenue,Lakeside,License Renewal,2023-11-26,Resolved
+75,Health & Sanitation,Central District,Permit,2025-11-13,In Progress
+76,Transport,Greenfield,Complaint,2023-01-28,Resolved
+77,Municipal Services,Central District,License Renewal,2023-04-27,In Progress
+78,Social Welfare,Lakeside,Certificate,2025-11-24,Resolved
+79,Municipal Services,Greenfield,Subsidy Application,2025-05-31,Resolved
+80,Education,Harbor Bay,License Renewal,2023-01-20,Pending
+81,Public Works,Harbor Bay,Permit,2025-05-23,In Progress
+82,Public Works,Hillview,Subsidy Application,2024-10-26,Closed
+83,Social Welfare,Central District,Permit,2024-03-28,Resolved
+84,Transport,Lakeside,Certificate,2024-12-15,Closed
+85,Municipal Services,Hillview,Information,2023-09-29,In Progress
+86,Transport,Harbor Bay,License Renewal,2025-06-13,Pending
+87,Transport,Northgate,Complaint,2024-10-13,In Progress
+88,Municipal Services,Harbor Bay,Permit,2023-12-07,In Progress
+89,Transport,Greenfield,Information,2023-07-01,In Progress
+90,Education,Riverside,Complaint,2023-05-07,Pending
+91,Education,Northgate,Permit,2023-07-11,Pending
+92,Health & Sanitation,Central District,Information,2025-01-16,Resolved
+93,Social Welfare,Lakeside,License Renewal,2024-07-06,Closed
+94,Social Welfare,Harbor Bay,Information,2023-02-17,In Progress
+95,Transport,Riverside,Permit,2023-10-01,Resolved
+96,Transport,Lakeside,Permit,2023-02-23,Resolved
+97,Transport,Hillview,License Renewal,2023-04-22,Closed
+98,Revenue,Northgate,Complaint,2025-10-10,Pending
+99,Social Welfare,Harbor Bay,Subsidy Application,2025-09-16,Closed
+100,Public Works,Harbor Bay,Information,2025-05-04,Resolved
+101,Education,Harbor Bay,Subsidy Application,2023-05-28,Resolved
+102,Public Works,Hillview,License Renewal,2025-07-28,Resolved
+103,Social Welfare,Lakeside,Subsidy Application,2024-12-01,In Progress
+104,Revenue,Northgate,Complaint,2024-06-07,Resolved
+105,Education,Riverside,Complaint,2024-02-07,Resolved
+106,Social Welfare,Lakeside,Complaint,2024-02-20,Closed
+107,Municipal Services,Lakeside,Subsidy Application,2025-11-05,Closed
+108,Social Welfare,Hillview,Subsidy Application,2023-12-26,Resolved
+109,Transport,Harbor Bay,Complaint,2024-12-16,Closed
+110,Health & Sanitation,Hillview,Subsidy Application,2024-11-24,In Progress
+111,Municipal Services,Harbor Bay,Certificate,2023-08-10,Closed
+112,Health & Sanitation,Greenfield,License Renewal,2023-05-25,Resolved
+113,Education,Northgate,Information,2025-03-06,Pending
+114,Health & Sanitation,Greenfield,Subsidy Application,2023-05-31,Closed
+115,Municipal Services,Harbor Bay,Complaint,2024-10-12,Closed
+116,Transport,Harbor Bay,License Renewal,2025-11-02,In Progress
+117,Social Welfare,Central District,Certificate,2023-04-15,Resolved
+118,Municipal Services,Riverside,Certificate,2024-09-11,Resolved
+119,Health & Sanitation,Hillview,Subsidy Application,2024-07-26,Closed
+120,Transport,Harbor Bay,Information,2024-06-23,Resolved
+121,Revenue,Greenfield,License Renewal,2023-05-12,Pending
+122,Social Welfare,Northgate,Complaint,2024-12-22,Resolved
+123,Transport,Harbor Bay,Permit,2025-01-05,Resolved
+124,Social Welfare,Greenfield,Subsidy Application,2025-04-15,In Progress
+125,Social Welfare,Lakeside,Information,2023-12-11,In Progress
+126,Transport,Riverside,Certificate,2025-10-22,Resolved
+127,Social Welfare,Lakeside,Certificate,2025-03-10,Resolved
+128,Transport,Greenfield,Complaint,2025-05-05,Resolved
+129,Revenue,Lakeside,Information,2025-12-17,Closed
+130,Social Welfare,Greenfield,Complaint,2023-05-10,Closed
+131,Transport,Central District,Certificate,2023-05-14,Resolved
+132,Revenue,Central District,Information,2023-01-14,Resolved
+133,Social Welfare,Harbor Bay,Complaint,2023-11-20,Resolved
+134,Public Works,Hillview,Certificate,2023-11-27,Closed
+135,Social Welfare,Harbor Bay,Information,2023-05-02,Closed
+136,Revenue,Greenfield,Subsidy Application,2023-11-08,Closed
+137,Revenue,Northgate,Information,2025-12-31,Resolved
+138,Revenue,Central District,Information,2023-04-10,Closed
+139,Transport,Northgate,Permit,2023-09-21,In Progress
+140,Social Welfare,Harbor Bay,Subsidy Application,2023-08-06,Closed
+141,Public Works,Central District,License Renewal,2023-02-09,Pending
+142,Municipal Services,Northgate,Subsidy Application,2024-10-26,Closed
+143,Transport,Riverside,Permit,2025-07-19,Pending
+144,Education,Harbor Bay,License Renewal,2025-10-13,Closed
+145,Social Welfare,Central District,Subsidy Application,2025-07-07,Pending
+146,Health & Sanitation,Riverside,Certificate,2023-05-17,Resolved
+147,Health & Sanitation,Harbor Bay,Information,2024-11-21,Closed
+148,Health & Sanitation,Riverside,Subsidy Application,2025-03-16,In Progress
+149,Revenue,Riverside,Certificate,2025-02-17,Closed
+150,Social Welfare,Central District,Information,2023-03-01,Resolved
+151,Revenue,Northgate,Permit,2025-08-27,Closed
+152,Public Works,Riverside,Complaint,2023-04-11,In Progress
+153,Public Works,Greenfield,Information,2024-05-17,Closed
+154,Municipal Services,Central District,License Renewal,2024-09-19,In Progress
+155,Municipal Services,Greenfield,Information,2023-11-27,Resolved
+156,Health & Sanitation,Central District,Permit,2024-12-12,Closed
+157,Municipal Services,Riverside,Complaint,2024-07-11,Resolved
+158,Transport,Hillview,Certificate,2023-05-11,In Progress
+159,Transport,Riverside,Certificate,2023-11-30,Resolved
+160,Social Welfare,Central District,Complaint,2024-11-26,Resolved
+161,Municipal Services,Lakeside,License Renewal,2023-08-27,Resolved
+162,Education,Lakeside,License Renewal,2023-02-09,Resolved
+163,Health & Sanitation,Hillview,Certificate,2023-09-05,Resolved
+164,Public Works,Hillview,Information,2025-02-08,Resolved
+165,Education,Central District,Information,2023-12-13,Closed
+166,Public Works,Hillview,Permit,2024-04-17,Resolved
+167,Health & Sanitation,Lakeside,License Renewal,2024-07-15,Closed
+168,Health & Sanitation,Greenfield,Certificate,2025-10-06,Resolved
+169,Social Welfare,Hillview,Permit,2025-05-26,Resolved
+170,Health & Sanitation,Harbor Bay,Complaint,2024-06-25,Pending
+171,Revenue,Northgate,License Renewal,2025-07-11,Pending
+172,Revenue,Riverside,Information,2024-01-02,In Progress
+173,Social Welfare,Lakeside,Certificate,2025-03-24,Pending
+174,Health & Sanitation,Harbor Bay,Subsidy Application,2025-07-27,Resolved
+175,Education,Riverside,Permit,2024-10-20,Pending
+176,Health & Sanitation,Lakeside,Information,2025-11-16,Closed
+177,Health & Sanitation,Harbor Bay,Complaint,2023-12-07,Closed
+178,Municipal Services,Central District,Subsidy Application,2024-03-01,Resolved
+179,Public Works,Northgate,Subsidy Application,2023-08-18,Resolved
+180,Health & Sanitation,Riverside,Subsidy Application,2023-07-01,Closed
+181,Transport,Greenfield,License Renewal,2024-09-01,Closed
+182,Social Welfare,Greenfield,Information,2023-06-05,Resolved
+183,Social Welfare,Lakeside,Permit,2023-03-29,Closed
+184,Revenue,Hillview,Complaint,2024-05-29,In Progress
+185,Public Works,Riverside,Permit,2025-09-21,Pending
+186,Education,Riverside,Permit,2023-11-17,Resolved
+187,Transport,Central District,Subsidy Application,2024-06-24,Pending
+188,Municipal Services,Riverside,License Renewal,2025-07-13,Resolved
+189,Health & Sanitation,Central District,Complaint,2025-01-04,Closed
+190,Education,Northgate,Subsidy Application,2024-02-06,Resolved
+191,Transport,Lakeside,License Renewal,2025-07-14,Resolved
+192,Health & Sanitation,Harbor Bay,Subsidy Application,2025-07-22,Resolved
+193,Health & Sanitation,Greenfield,Permit,2024-10-05,Closed
+194,Public Works,Lakeside,Information,2024-06-30,Resolved
+195,Health & Sanitation,Northgate,Certificate,2024-03-12,Closed
+196,Education,Central District,Complaint,2023-07-14,Resolved
+197,Public Works,Riverside,Permit,2023-01-28,Closed
+198,Education,Hillview,Complaint,2023-12-04,Resolved
+199,Health & Sanitation,Northgate,Complaint,2023-11-01,Closed
+200,Health & Sanitation,Central District,Subsidy Application,2025-12-12,Resolved
+201,Transport,Hillview,License Renewal,2025-04-14,Closed
+202,Health & Sanitation,Harbor Bay,Permit,2025-11-21,Closed
+203,Health & Sanitation,Greenfield,Certificate,2023-05-06,Closed
+204,Social Welfare,Hillview,Information,2024-08-29,Resolved
+205,Public Works,Greenfield,Certificate,2025-12-15,In Progress
+206,Social Welfare,Harbor Bay,License Renewal,2025-04-01,Resolved
+207,Revenue,Northgate,Permit,2023-02-14,Closed
+208,Transport,Hillview,License Renewal,2025-12-16,Resolved
+209,Public Works,Greenfield,Permit,2024-03-27,Closed
+210,Education,Northgate,Permit,2024-08-31,Closed
+211,Municipal Services,Greenfield,Complaint,2025-06-20,Pending
+212,Revenue,Lakeside,License Renewal,2023-02-23,Pending
+213,Transport,Central District,Subsidy Application,2025-02-20,Closed
+214,Revenue,Greenfield,Subsidy Application,2025-03-21,Closed
+215,Public Works,Northgate,License Renewal,2023-09-15,Resolved
+216,Municipal Services,Greenfield,Complaint,2023-01-05,Resolved
+217,Municipal Services,Central District,Information,2023-02-02,Resolved
+218,Education,Greenfield,Information,2025-01-06,In Progress
+219,Public Works,Harbor Bay,Information,2024-01-17,Closed
+220,Transport,Lakeside,Subsidy Application,2024-10-08,Resolved
+221,Revenue,Riverside,Information,2025-08-29,In Progress
+222,Education,Northgate,Subsidy Application,2024-01-10,Closed
+223,Public Works,Harbor Bay,Information,2025-12-30,In Progress
+224,Social Welfare,Lakeside,Information,2023-05-30,Resolved
+225,Municipal Services,Greenfield,License Renewal,2025-02-07,Resolved
+226,Revenue,Lakeside,Complaint,2025-09-30,Resolved
+227,Public Works,Northgate,Certificate,2024-02-05,Pending
+228,Public Works,Riverside,Information,2023-01-20,Resolved
+229,Transport,Central District,License Renewal,2024-01-12,Resolved
+230,Transport,Greenfield,License Renewal,2025-04-04,Resolved
+231,Transport,Riverside,Complaint,2025-09-10,In Progress
+232,Health & Sanitation,Lakeside,License Renewal,2025-09-23,Resolved
+233,Transport,Harbor Bay,Permit,2024-10-09,Resolved
+234,Revenue,Lakeside,License Renewal,2023-09-22,Resolved
+235,Municipal Services,Riverside,Complaint,2025-08-16,In Progress
+236,Revenue,Hillview,Permit,2025-05-18,Closed
+237,Education,Hillview,License Renewal,2024-06-05,Closed
+238,Education,Central District,Permit,2025-06-11,Closed
+239,Municipal Services,Harbor Bay,Complaint,2023-07-22,Resolved
+240,Public Works,Northgate,Complaint,2024-12-16,Closed
+241,Social Welfare,Hillview,License Renewal,2024-04-19,Pending
+242,Transport,Greenfield,Subsidy Application,2023-04-23,Pending
+243,Revenue,Riverside,Information,2023-03-13,Resolved
+244,Municipal Services,Hillview,Subsidy Application,2023-12-09,Pending
+245,Social Welfare,Northgate,Information,2024-02-26,Pending
+246,Transport,Central District,Complaint,2023-08-15,Resolved
+247,Health & Sanitation,Lakeside,Permit,2024-04-01,Pending
+248,Public Works,Northgate,Complaint,2025-08-03,Pending
+249,Revenue,Hillview,Permit,2024-06-20,Resolved
+250,Public Works,Hillview,Information,2025-05-05,Closed
+251,Health & Sanitation,Riverside,Permit,2023-12-20,In Progress
+252,Transport,Hillview,License Renewal,2025-01-18,In Progress
+253,Social Welfare,Lakeside,Permit,2025-10-16,Pending
+254,Health & Sanitation,Hillview,License Renewal,2025-02-18,In Progress
+255,Education,Northgate,Permit,2023-06-01,Closed
+256,Revenue,Northgate,License Renewal,2023-07-26,Pending
+257,Municipal Services,Northgate,Subsidy Application,2024-11-10,In Progress
+258,Revenue,Hillview,Permit,2024-10-08,Closed
+259,Health & Sanitation,Northgate,Permit,2025-07-24,Resolved
+260,Health & Sanitation,Riverside,License Renewal,2025-04-27,Closed
+261,Public Works,Riverside,Permit,2025-10-03,Resolved
+262,Transport,Central District,License Renewal,2025-12-15,Resolved
+263,Social Welfare,Harbor Bay,Certificate,2023-12-15,Closed
+264,Revenue,Central District,Permit,2023-08-26,Resolved
+265,Education,Lakeside,Subsidy Application,2023-03-27,Pending
+266,Social Welfare,Lakeside,Complaint,2023-01-21,In Progress
+267,Education,Harbor Bay,License Renewal,2025-02-15,Closed
+268,Social Welfare,Lakeside,Certificate,2025-09-02,Resolved
+269,Municipal Services,Northgate,Subsidy Application,2023-06-07,Closed
+270,Revenue,Riverside,Subsidy Application,2024-07-09,Closed
+271,Municipal Services,Northgate,License Renewal,2023-01-19,Closed
+272,Education,Central District,Complaint,2023-05-20,Closed
+273,Revenue,Greenfield,Complaint,2024-08-10,Resolved
+274,Municipal Services,Riverside,Subsidy Application,2023-02-25,Resolved
+275,Revenue,Lakeside,Complaint,2024-12-28,Closed
+276,Municipal Services,Northgate,Certificate,2024-10-14,In Progress
+277,Social Welfare,Greenfield,License Renewal,2023-10-06,Resolved
+278,Municipal Services,Hillview,Information,2024-03-10,Resolved
+279,Health & Sanitation,Harbor Bay,Subsidy Application,2024-09-13,Closed
+280,Social Welfare,Greenfield,Certificate,2024-04-04,Resolved
+281,Transport,Northgate,Certificate,2025-05-22,Resolved
+282,Public Works,Lakeside,License Renewal,2023-04-14,Closed
+283,Education,Lakeside,Certificate,2025-01-18,In Progress
+284,Public Works,Greenfield,Permit,2023-07-15,In Progress
+285,Transport,Greenfield,License Renewal,2025-09-27,In Progress
+286,Public Works,Hillview,License Renewal,2025-03-14,Closed
+287,Education,Lakeside,Complaint,2024-07-20,Closed
+288,Education,Harbor Bay,Information,2025-05-08,Resolved
+289,Health & Sanitation,Northgate,Subsidy Application,2025-09-17,Closed
+290,Transport,Harbor Bay,Information,2023-04-20,In Progress
+291,Health & Sanitation,Harbor Bay,Complaint,2023-01-26,Closed
+292,Transport,Lakeside,Subsidy Application,2025-02-27,Closed
+293,Education,Lakeside,Information,2023-12-16,Resolved
+294,Health & Sanitation,Central District,Complaint,2024-03-24,Resolved
+295,Education,Greenfield,Information,2024-05-27,In Progress
+296,Public Works,Lakeside,Complaint,2024-03-07,In Progress
+297,Public Works,Riverside,Permit,2025-01-20,Resolved
+298,Revenue,Greenfield,Subsidy Application,2023-09-24,Pending
+299,Health & Sanitation,Harbor Bay,Information,2025-08-23,In Progress
+300,Health & Sanitation,Riverside,License Renewal,2023-07-23,Resolved
+301,Revenue,Hillview,Complaint,2023-10-12,Pending
+302,Revenue,Hillview,Certificate,2025-11-17,Resolved
+303,Education,Hillview,License Renewal,2023-05-02,In Progress
+304,Revenue,Lakeside,Permit,2025-04-18,Closed
+305,Social Welfare,Greenfield,Certificate,2025-12-15,Closed
+306,Public Works,Greenfield,Information,2023-03-20,In Progress
+307,Transport,Lakeside,Permit,2024-08-28,Pending
+308,Social Welfare,Harbor Bay,Subsidy Application,2024-11-06,Resolved
+309,Health & Sanitation,Riverside,Certificate,2023-10-05,In Progress
+310,Revenue,Harbor Bay,Complaint,2024-10-02,Closed
+311,Social Welfare,Lakeside,License Renewal,2024-02-11,Resolved
+312,Revenue,Harbor Bay,Certificate,2025-04-26,In Progress
+313,Education,Greenfield,Complaint,2023-05-13,Closed
+314,Social Welfare,Northgate,Complaint,2023-10-17,Closed
+315,Education,Riverside,Information,2024-03-29,Resolved
+316,Municipal Services,Riverside,License Renewal,2025-02-17,Closed
+317,Education,Greenfield,Subsidy Application,2024-01-07,Resolved
+318,Social Welfare,Riverside,Permit,2023-09-26,In Progress
+319,Revenue,Greenfield,Certificate,2025-08-31,Closed
+320,Public Works,Hillview,Permit,2024-06-21,Resolved
+321,Public Works,Hillview,Subsidy Application,2024-04-21,In Progress
+322,Public Works,Northgate,Permit,2025-11-09,Resolved
+323,Social Welfare,Greenfield,Certificate,2023-06-29,Resolved
+324,Transport,Riverside,Certificate,2023-10-05,Pending
+325,Public Works,Northgate,Certificate,2025-10-01,Resolved
+326,Transport,Central District,Certificate,2024-05-24,Resolved
+327,Health & Sanitation,Hillview,Information,2023-07-25,Closed
+328,Revenue,Harbor Bay,Subsidy Application,2025-03-23,Resolved
+329,Social Welfare,Riverside,Subsidy Application,2025-10-06,Resolved
+330,Health & Sanitation,Northgate,License Renewal,2024-01-11,Closed
+331,Education,Central District,Certificate,2025-04-02,Closed
+332,Social Welfare,Riverside,Permit,2025-10-09,Resolved
+333,Public Works,Central District,Subsidy Application,2023-01-03,Closed
+334,Municipal Services,Riverside,License Renewal,2023-03-10,Resolved
+335,Social Welfare,Northgate,Complaint,2023-06-16,Resolved
+336,Health & Sanitation,Lakeside,Certificate,2025-10-07,Resolved
+337,Public Works,Harbor Bay,Subsidy Application,2024-05-20,Resolved
+338,Education,Central District,Certificate,2024-06-02,Closed
+339,Health & Sanitation,Lakeside,Information,2023-07-14,Resolved
+340,Transport,Harbor Bay,Information,2023-02-14,Resolved
+341,Public Works,Greenfield,Subsidy Application,2025-04-01,Closed
+342,Health & Sanitation,Hillview,Subsidy Application,2024-12-24,Resolved
+343,Public Works,Greenfield,Subsidy Application,2024-02-06,Closed
+344,Public Works,Lakeside,License Renewal,2024-09-07,Closed
+345,Education,Hillview,Subsidy Application,2025-09-21,Resolved
+346,Municipal Services,Central District,Complaint,2024-01-11,Resolved
+347,Health & Sanitation,Hillview,Permit,2023-05-18,Pending
+348,Public Works,Central District,Certificate,2024-12-19,Resolved
+349,Public Works,Northgate,License Renewal,2023-12-24,In Progress
+350,Municipal Services,Harbor Bay,License Renewal,2025-08-01,In Progress
+351,Transport,Central District,Permit,2023-05-22,In Progress
+352,Social Welfare,Northgate,Permit,2023-11-07,Resolved
+353,Transport,Greenfield,Subsidy Application,2023-08-10,Resolved
+354,Health & Sanitation,Central District,Subsidy Application,2025-11-10,Resolved
+355,Social Welfare,Riverside,Permit,2024-11-16,Resolved
+356,Social Welfare,Greenfield,Information,2024-03-14,Closed
+357,Health & Sanitation,Northgate,Information,2024-03-14,Closed
+358,Transport,Central District,Complaint,2024-05-01,Closed
+359,Social Welfare,Harbor Bay,Permit,2023-12-20,Resolved
+360,Education,Hillview,Complaint,2024-11-23,Resolved
+361,Social Welfare,Riverside,Complaint,2025-09-27,Closed
+362,Public Works,Harbor Bay,License Renewal,2025-12-08,Closed
+363,Transport,Harbor Bay,Permit,2025-04-15,Resolved
+364,Education,Hillview,Subsidy Application,2023-09-21,Resolved
+365,Education,Lakeside,Permit,2023-10-10,Resolved
+366,Public Works,Lakeside,Permit,2023-08-28,Closed
+367,Public Works,Greenfield,Information,2023-07-03,Pending
+368,Revenue,Lakeside,Complaint,2025-05-24,Closed
+369,Municipal Services,Northgate,Subsidy Application,2025-04-28,Pending
+370,Revenue,Lakeside,Complaint,2025-12-30,In Progress
+371,Transport,Riverside,Certificate,2024-04-08,Resolved
+372,Transport,Greenfield,Permit,2025-12-10,Pending
+373,Transport,Northgate,Information,2025-05-16,In Progress
+374,Health & Sanitation,Greenfield,Permit,2024-12-28,Pending
+375,Education,Harbor Bay,Information,2023-07-13,Resolved
+376,Health & Sanitation,Hillview,Permit,2024-07-02,Closed
+377,Social Welfare,Central District,Certificate,2025-12-23,Closed
+378,Revenue,Hillview,Certificate,2023-04-15,Closed
+379,Revenue,Greenfield,Permit,2023-12-15,Resolved
+380,Municipal Services,Lakeside,Permit,2023-02-26,Resolved
+381,Social Welfare,Lakeside,Permit,2025-05-13,Closed
+382,Transport,Harbor Bay,License Renewal,2024-04-01,Resolved
+383,Municipal Services,Harbor Bay,Subsidy Application,2025-05-28,Resolved
+384,Municipal Services,Greenfield,Permit,2023-06-07,Closed
+385,Transport,Northgate,Permit,2023-06-18,Resolved
+386,Municipal Services,Northgate,Information,2023-02-27,Pending
+387,Revenue,Hillview,License Renewal,2025-04-28,Pending
+388,Public Works,Central District,Subsidy Application,2025-06-21,In Progress
+389,Revenue,Riverside,Certificate,2025-08-01,Closed
+390,Health & Sanitation,Hillview,Complaint,2025-06-16,Pending
+391,Public Works,Lakeside,Information,2025-03-19,In Progress
+392,Public Works,Harbor Bay,Permit,2024-07-06,Closed
+393,Social Welfare,Hillview,Permit,2024-02-08,In Progress
+394,Education,Riverside,Information,2025-04-03,Pending
+395,Social Welfare,Northgate,Complaint,2023-07-13,In Progress
+396,Revenue,Harbor Bay,Certificate,2024-03-12,Closed
+397,Social Welfare,Northgate,License Renewal,2024-12-17,Resolved
+398,Transport,Lakeside,Permit,2025-08-17,Closed
+399,Transport,Greenfield,Complaint,2023-07-30,In Progress
+400,Health & Sanitation,Central District,License Renewal,2023-11-13,Closed
+401,Revenue,Hillview,Subsidy Application,2024-08-26,Closed
+402,Public Works,Central District,Complaint,2023-01-30,Pending
+403,Transport,Central District,Complaint,2024-06-16,In Progress
+404,Public Works,Lakeside,Permit,2025-04-10,Closed
+405,Public Works,Hillview,Certificate,2024-02-27,In Progress
+406,Revenue,Hillview,Certificate,2023-12-11,Resolved
+407,Education,Central District,License Renewal,2023-03-14,Pending
+408,Revenue,Riverside,Information,2025-09-07,Resolved
+409,Social Welfare,Riverside,License Renewal,2025-09-02,Resolved
+410,Social Welfare,Hillview,License Renewal,2025-10-22,Pending
+411,Public Works,Riverside,Complaint,2024-10-04,In Progress
+412,Public Works,Central District,Certificate,2023-08-23,Pending
+413,Public Works,Riverside,Certificate,2024-04-08,In Progress
+414,Revenue,Northgate,Information,2025-07-31,Resolved
+415,Public Works,Lakeside,Permit,2023-03-02,Resolved
+416,Public Works,Riverside,License Renewal,2024-10-31,In Progress
+417,Social Welfare,Greenfield,Certificate,2025-10-15,Pending
+418,Social Welfare,Northgate,Certificate,2023-05-07,Resolved
+419,Public Works,Northgate,Permit,2025-07-23,Closed
+420,Revenue,Harbor Bay,Subsidy Application,2024-07-30,Closed
+421,Health & Sanitation,Northgate,Permit,2024-03-15,Resolved
+422,Health & Sanitation,Greenfield,Certificate,2024-09-24,Closed
+423,Transport,Riverside,Subsidy Application,2025-12-08,Resolved
+424,Health & Sanitation,Hillview,Permit,2025-11-30,Resolved
+425,Social Welfare,Lakeside,Subsidy Application,2024-10-02,In Progress
+426,Education,Lakeside,Permit,2023-07-31,Pending
+427,Social Welfare,Greenfield,Certificate,2024-10-07,Resolved
+428,Education,Lakeside,Complaint,2024-04-17,Resolved
+429,Public Works,Greenfield,Subsidy Application,2025-10-19,Resolved
+430,Social Welfare,Lakeside,Permit,2024-05-09,Resolved
+431,Public Works,Hillview,Permit,2024-12-22,Resolved
+432,Public Works,Lakeside,License Renewal,2024-01-14,Resolved
+433,Health & Sanitation,Northgate,Permit,2023-07-02,Closed
+434,Transport,Lakeside,License Renewal,2023-08-24,Resolved
+435,Social Welfare,Harbor Bay,Information,2023-10-10,Closed
+436,Transport,Greenfield,Permit,2024-10-16,Resolved
+437,Transport,Northgate,Information,2025-11-02,Resolved
+438,Revenue,Greenfield,License Renewal,2024-09-26,Pending
+439,Education,Northgate,License Renewal,2025-01-15,Resolved
+440,Revenue,Northgate,Complaint,2025-03-25,Closed
+441,Municipal Services,Hillview,Permit,2024-05-25,Pending
+442,Health & Sanitation,Harbor Bay,License Renewal,2023-12-29,Closed
+443,Transport,Lakeside,License Renewal,2024-09-11,In Progress
+444,Education,Riverside,Complaint,2025-04-29,Resolved
+445,Municipal Services,Hillview,Permit,2025-11-24,Closed
+446,Social Welfare,Harbor Bay,License Renewal,2023-07-25,Resolved
+447,Transport,Greenfield,Information,2024-02-15,Pending
+448,Public Works,Harbor Bay,Information,2024-06-12,Resolved
+449,Education,Greenfield,Subsidy Application,2024-10-27,Resolved
+450,Transport,Lakeside,Certificate,2024-04-02,Pending
+451,Transport,Harbor Bay,Permit,2025-07-07,In Progress
+452,Education,Lakeside,Subsidy Application,2025-08-16,Pending
+453,Transport,Hillview,Information,2024-05-23,Closed
+454,Education,Riverside,Information,2025-01-02,Resolved
+455,Social Welfare,Central District,Certificate,2023-02-13,Resolved
+456,Transport,Hillview,License Renewal,2023-08-23,In Progress
+457,Education,Riverside,Complaint,2024-01-13,Pending
+458,Health & Sanitation,Greenfield,Permit,2024-03-19,Closed
+459,Public Works,Greenfield,Permit,2023-03-30,Resolved
+460,Transport,Greenfield,License Renewal,2024-11-26,Resolved
+461,Revenue,Hillview,Complaint,2023-02-09,Resolved
+462,Public Works,Greenfield,Complaint,2025-11-16,Pending
+463,Municipal Services,Central District,Information,2023-11-27,Closed
+464,Public Works,Northgate,Permit,2025-10-22,Closed
+465,Transport,Northgate,Permit,2023-03-07,Closed
+466,Transport,Riverside,Subsidy Application,2024-08-09,Closed
+467,Transport,Hillview,Subsidy Application,2024-03-11,Resolved
+468,Transport,Northgate,Permit,2025-11-27,Resolved
+469,Social Welfare,Riverside,Information,2023-11-10,Closed
+470,Municipal Services,Northgate,Subsidy Application,2025-08-08,Closed
+471,Health & Sanitation,Harbor Bay,Certificate,2025-12-05,Closed
+472,Public Works,Greenfield,Information,2023-05-20,Closed
+473,Public Works,Hillview,Complaint,2024-08-18,Closed
+474,Municipal Services,Greenfield,Complaint,2025-02-11,Resolved
+475,Health & Sanitation,Hillview,License Renewal,2024-02-28,Resolved
+476,Municipal Services,Lakeside,Certificate,2023-04-09,Pending
+477,Health & Sanitation,Harbor Bay,Subsidy Application,2024-05-03,Closed
+478,Social Welfare,Central District,Certificate,2023-02-08,In Progress
+479,Transport,Riverside,Permit,2025-12-05,In Progress
+480,Public Works,Hillview,Information,2025-10-23,Closed
+481,Revenue,Riverside,Information,2023-02-23,In Progress
+482,Transport,Northgate,Certificate,2023-08-02,Resolved
+483,Public Works,Greenfield,Permit,2024-08-11,Resolved
+484,Social Welfare,Riverside,Information,2025-05-27,Resolved
+485,Education,Greenfield,Information,2025-11-05,Resolved
+486,Revenue,Northgate,Complaint,2023-09-05,Resolved
+487,Education,Greenfield,License Renewal,2024-02-19,Closed
+488,Revenue,Hillview,Complaint,2023-07-20,Resolved
+489,Municipal Services,Central District,Permit,2025-01-07,Resolved
+490,Social Welfare,Riverside,Subsidy Application,2025-03-02,In Progress
+491,Social Welfare,Greenfield,Subsidy Application,2023-07-25,Pending
+492,Education,Hillview,Information,2024-07-23,Resolved
+493,Transport,Hillview,Permit,2025-12-26,Resolved
+494,Health & Sanitation,Hillview,License Renewal,2024-04-07,Pending
+495,Social Welfare,Central District,Permit,2023-09-07,Resolved
+496,Education,Northgate,Information,2025-12-11,Resolved
+497,Health & Sanitation,Greenfield,Permit,2024-06-05,Pending
+498,Social Welfare,Harbor Bay,Subsidy Application,2024-12-11,Closed
+499,Transport,Lakeside,Complaint,2024-11-30,Closed
+500,Social Welfare,Central District,Permit,2024-01-17,Resolved
+501,Social Welfare,Central District,License Renewal,2025-11-18,Resolved
+502,Education,Lakeside,Information,2025-06-09,Resolved
+503,Revenue,Harbor Bay,Complaint,2024-05-18,In Progress
+504,Education,Harbor Bay,Complaint,2023-05-24,In Progress
+505,Public Works,Central District,Certificate,2025-03-30,Closed
+506,Social Welfare,Riverside,Information,2023-05-02,Closed
+507,Social Welfare,Riverside,Permit,2023-08-05,In Progress
+508,Public Works,Hillview,Permit,2025-08-25,Closed
+509,Municipal Services,Central District,License Renewal,2023-07-11,Resolved
+510,Social Welfare,Hillview,Subsidy Application,2023-06-11,In Progress
+511,Municipal Services,Lakeside,Complaint,2023-05-20,Resolved
+512,Social Welfare,Central District,Certificate,2023-03-18,Resolved
+513,Municipal Services,Harbor Bay,Information,2025-03-30,Closed
+514,Municipal Services,Hillview,Complaint,2025-06-18,In Progress
+515,Public Works,Lakeside,Permit,2023-07-13,Resolved
+516,Public Works,Lakeside,Subsidy Application,2023-09-22,Closed
+517,Municipal Services,Lakeside,Permit,2023-10-26,In Progress
+518,Revenue,Hillview,Subsidy Application,2023-11-29,Resolved
+519,Transport,Riverside,Information,2025-04-16,Closed
+520,Public Works,Hillview,Information,2024-12-05,Closed
+521,Education,Greenfield,Complaint,2024-11-03,Closed
+522,Social Welfare,Greenfield,Information,2025-05-17,Resolved
+523,Social Welfare,Northgate,Subsidy Application,2023-01-18,Resolved
+524,Health & Sanitation,Hillview,Complaint,2024-03-22,Resolved
+525,Social Welfare,Hillview,Information,2025-07-05,Pending
+526,Education,Riverside,Permit,2025-05-19,Closed
+527,Social Welfare,Greenfield,Subsidy Application,2025-08-14,Closed
+528,Municipal Services,Lakeside,Certificate,2024-03-16,In Progress
+529,Social Welfare,Central District,Information,2025-10-25,Resolved
+530,Transport,Hillview,Information,2023-11-21,In Progress
+531,Municipal Services,Riverside,Subsidy Application,2023-03-05,Closed
+532,Social Welfare,Lakeside,Certificate,2025-07-03,Closed
+533,Education,Riverside,Subsidy Application,2023-07-12,Closed
+534,Transport,Riverside,License Renewal,2025-09-27,In Progress
+535,Public Works,Central District,License Renewal,2025-06-11,In Progress
+536,Transport,Riverside,Complaint,2025-11-23,In Progress
+537,Revenue,Hillview,License Renewal,2024-04-19,In Progress
+538,Social Welfare,Harbor Bay,Information,2025-04-25,Resolved
+539,Social Welfare,Harbor Bay,License Renewal,2023-08-22,Pending
+540,Education,Hillview,Complaint,2025-12-25,Pending
+541,Municipal Services,Riverside,License Renewal,2024-07-22,Closed
+542,Social Welfare,Northgate,Certificate,2024-03-09,Closed
+543,Municipal Services,Lakeside,Permit,2023-07-26,In Progress
+544,Health & Sanitation,Lakeside,Complaint,2024-06-09,Closed
+545,Health & Sanitation,Central District,Subsidy Application,2025-01-26,Closed
+546,Municipal Services,Lakeside,Information,2024-03-18,Closed
+547,Revenue,Riverside,License Renewal,2025-03-10,Closed
+548,Transport,Northgate,Complaint,2024-05-28,In Progress
+549,Municipal Services,Riverside,Complaint,2024-05-23,In Progress
+550,Municipal Services,Harbor Bay,Permit,2025-09-21,Closed
+551,Education,Riverside,Information,2023-10-28,In Progress
+552,Municipal Services,Northgate,Certificate,2025-10-31,Resolved
+553,Transport,Riverside,Complaint,2025-07-16,Resolved
+554,Municipal Services,Northgate,Certificate,2023-06-27,Resolved
+555,Health & Sanitation,Harbor Bay,Certificate,2023-08-20,Closed
+556,Education,Harbor Bay,Permit,2025-07-18,In Progress
+557,Health & Sanitation,Northgate,License Renewal,2025-08-08,Resolved
+558,Revenue,Central District,Information,2025-04-12,In Progress
+559,Revenue,Harbor Bay,Certificate,2025-10-25,Closed
+560,Transport,Hillview,Certificate,2025-08-18,Resolved
+561,Transport,Harbor Bay,Certificate,2025-06-18,Closed
+562,Education,Lakeside,Complaint,2023-05-10,In Progress
+563,Public Works,Hillview,Subsidy Application,2024-07-07,Resolved
+564,Transport,Lakeside,Subsidy Application,2025-05-12,Closed
+565,Social Welfare,Riverside,Subsidy Application,2025-03-18,Resolved
+566,Municipal Services,Hillview,Subsidy Application,2023-07-26,Closed
+567,Health & Sanitation,Greenfield,Certificate,2025-03-02,Closed
+568,Municipal Services,Greenfield,Complaint,2024-01-21,Resolved
+569,Education,Hillview,Certificate,2025-12-17,Pending
+570,Education,Lakeside,Information,2025-08-17,In Progress
+571,Health & Sanitation,Harbor Bay,Information,2024-02-24,Closed
+572,Health & Sanitation,Greenfield,Subsidy Application,2023-11-27,Closed
+573,Municipal Services,Lakeside,Permit,2024-10-26,Resolved
+574,Transport,Harbor Bay,License Renewal,2023-01-27,In Progress
+575,Transport,Central District,Permit,2024-09-09,Resolved
+576,Health & Sanitation,Northgate,Complaint,2024-01-17,Closed
+577,Social Welfare,Northgate,License Renewal,2024-03-10,Closed
+578,Transport,Northgate,Complaint,2025-04-01,In Progress
+579,Health & Sanitation,Greenfield,Permit,2025-03-28,Closed
+580,Public Works,Riverside,Information,2024-08-05,Closed
+581,Social Welfare,Riverside,Subsidy Application,2023-09-10,Pending
+582,Public Works,Greenfield,Complaint,2025-02-17,Resolved
+583,Public Works,Harbor Bay,License Renewal,2024-08-05,Resolved
+584,Revenue,Hillview,Certificate,2024-12-02,In Progress
+585,Revenue,Greenfield,License Renewal,2025-06-08,Resolved
+586,Transport,Central District,Certificate,2023-06-04,Closed
+587,Municipal Services,Greenfield,Subsidy Application,2025-10-07,Resolved
+588,Social Welfare,Riverside,Permit,2023-08-21,Pending
+589,Municipal Services,Northgate,Complaint,2023-03-20,Closed
+590,Revenue,Northgate,Certificate,2023-05-26,Closed
+591,Social Welfare,Central District,Certificate,2025-04-28,Resolved
+592,Public Works,Greenfield,Permit,2024-11-30,Resolved
+593,Transport,Central District,Complaint,2024-05-05,Resolved
+594,Municipal Services,Hillview,Certificate,2023-07-06,Closed
+595,Social Welfare,Riverside,Complaint,2023-06-18,In Progress
+596,Social Welfare,Harbor Bay,Subsidy Application,2023-12-28,Closed
+597,Education,Harbor Bay,License Renewal,2023-03-27,Closed
+598,Municipal Services,Lakeside,Subsidy Application,2023-08-26,Closed
+599,Education,Greenfield,Certificate,2023-11-20,Resolved
+600,Municipal Services,Lakeside,Complaint,2024-08-30,Resolved
+601,Health & Sanitation,Central District,Certificate,2024-11-14,In Progress
+602,Public Works,Central District,Information,2025-01-09,Closed
+603,Education,Northgate,Subsidy Application,2024-05-04,Resolved
+604,Health & Sanitation,Northgate,License Renewal,2023-09-01,Resolved
+605,Social Welfare,Harbor Bay,Subsidy Application,2023-09-17,Closed
+606,Health & Sanitation,Hillview,Certificate,2025-04-13,Resolved
+607,Health & Sanitation,Hillview,Certificate,2024-11-10,Closed
+608,Transport,Hillview,License Renewal,2024-08-02,Resolved
+609,Transport,Harbor Bay,Certificate,2023-03-20,Resolved
+610,Education,Hillview,Information,2025-10-07,Resolved
+611,Health & Sanitation,Hillview,License Renewal,2025-11-20,Resolved
+612,Education,Riverside,Complaint,2023-08-26,Pending
+613,Education,Northgate,Information,2024-04-18,Closed
+614,Health & Sanitation,Harbor Bay,Subsidy Application,2023-02-05,Resolved
+615,Transport,Riverside,Certificate,2025-10-28,In Progress
+616,Public Works,Central District,Permit,2023-12-24,Resolved
+617,Public Works,Lakeside,Permit,2025-04-12,In Progress
+618,Municipal Services,Greenfield,License Renewal,2024-07-02,Closed
+619,Health & Sanitation,Harbor Bay,Complaint,2025-12-30,In Progress
+620,Social Welfare,Lakeside,Complaint,2023-10-02,In Progress
+621,Education,Central District,Subsidy Application,2025-12-24,Closed
+622,Revenue,Hillview,Complaint,2024-12-01,Closed
+623,Public Works,Greenfield,Permit,2023-08-12,Resolved
+624,Education,Harbor Bay,Permit,2023-11-29,Resolved
+625,Municipal Services,Greenfield,Complaint,2025-12-15,Closed
+626,Education,Harbor Bay,License Renewal,2023-10-22,Resolved
+627,Education,Hillview,Certificate,2024-09-06,Resolved
+628,Education,Central District,Complaint,2024-03-23,Closed
+629,Social Welfare,Lakeside,Complaint,2023-12-29,In Progress
+630,Health & Sanitation,Riverside,Information,2025-07-21,Resolved
+631,Revenue,Riverside,Certificate,2025-04-12,Resolved
+632,Municipal Services,Northgate,License Renewal,2023-12-13,In Progress
+633,Municipal Services,Central District,License Renewal,2023-10-29,Pending
+634,Revenue,Northgate,License Renewal,2024-09-29,Pending
+635,Revenue,Harbor Bay,Certificate,2023-06-20,Resolved
+636,Municipal Services,Hillview,Subsidy Application,2024-04-30,Pending
+637,Health & Sanitation,Harbor Bay,Information,2025-09-05,Pending
+638,Health & Sanitation,Riverside,Information,2025-09-17,Resolved
+639,Education,Riverside,License Renewal,2023-08-11,Resolved
+640,Revenue,Harbor Bay,Permit,2024-10-18,Closed
+641,Transport,Hillview,Information,2023-11-26,Resolved
+642,Social Welfare,Lakeside,Subsidy Application,2023-09-03,Pending
+643,Revenue,Lakeside,Complaint,2025-02-18,Pending
+644,Public Works,Hillview,Information,2024-12-06,Resolved
+645,Education,Harbor Bay,Information,2025-06-07,Closed
+646,Revenue,Northgate,License Renewal,2024-06-04,Resolved
+647,Education,Riverside,Permit,2023-02-16,In Progress
+648,Education,Hillview,Certificate,2024-03-29,In Progress
+649,Revenue,Harbor Bay,Information,2025-10-11,In Progress
+650,Education,Greenfield,Information,2023-01-20,Closed
